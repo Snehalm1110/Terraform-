@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+vectorstore/*
+!vectorstore/.gitkeep
+.venv/
+venv/
+data/evaluation_results.json
+.DS_Store

@@ -1,0 +1,218 @@
+[
+  {
+    "question": "Why is soil testing important before planting a crop?",
+    "expected_behavior": "Should explain soil testing purpose (pH, nutrients, planning fertilizer use) based on Section 1.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil Testing"]
+  },
+  {
+    "question": "माती परीक्षण का करावे?",
+    "expected_behavior": "Should answer in Marathi, explaining benefits of soil testing.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil Testing"]
+  },
+  {
+    "question": "What is black cotton soil and which crop is it best suited for?",
+    "expected_behavior": "Should describe black/regur soil and mention cotton suitability.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil Types"]
+  },
+  {
+    "question": "मातीचा pH पिकांसाठी का महत्त्वाचा आहे?",
+    "expected_behavior": "Should explain pH's effect on nutrient availability, in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil pH"]
+  },
+  {
+    "question": "What pH range is generally suitable for most crops?",
+    "expected_behavior": "Should state the near-neutral 6.5-7.5 range from the document.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil pH"]
+  },
+  {
+    "question": "NPK म्हणजे काय?",
+    "expected_behavior": "Should explain Nitrogen, Phosphorus, Potassium roles, in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["NPK"]
+  },
+  {
+    "question": "What does nitrogen deficiency look like in a plant?",
+    "expected_behavior": "Should mention yellowing of older leaves.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["NPK"]
+  },
+  {
+    "question": "What is the difference between FYM and vermicompost?",
+    "expected_behavior": "Should describe both organic manure types and their demo application rates.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Organic Manure"]
+  },
+  {
+    "question": "What is DAP fertilizer used for?",
+    "expected_behavior": "Should explain DAP supplies nitrogen and phosphorus.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Fertilizers"]
+  },
+  {
+    "question": "ठिबक सिंचनाचे फायदे काय आहेत?",
+    "expected_behavior": "Should list drip irrigation advantages in Marathi (water savings, less weeds, fertigation, etc.).",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Drip Irrigation"]
+  },
+  {
+    "question": "What is fertigation?",
+    "expected_behavior": "Should explain applying fertilizer dissolved in irrigation water via drip systems.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Drip Irrigation"]
+  },
+  {
+    "question": "What is mulching and why is it used?",
+    "expected_behavior": "Should explain mulching reduces evaporation and suppresses weeds.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Water Management"]
+  },
+  {
+    "question": "बीजप्रक्रिया म्हणजे काय?",
+    "expected_behavior": "Should explain seed treatment purpose and methods in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Seed Treatment"]
+  },
+  {
+    "question": "What is Rhizobium culture used for in seed treatment?",
+    "expected_behavior": "Should explain it promotes nitrogen fixation in legumes.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Seed Treatment"]
+  },
+  {
+    "question": "What is the difference between broadcasting and line sowing?",
+    "expected_behavior": "Should describe both sowing methods and their trade-offs.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Sowing Methods"]
+  },
+  {
+    "question": "पिकांची फेरपालट का करावी?",
+    "expected_behavior": "Should explain benefits of crop rotation in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Crop Rotation"]
+  },
+  {
+    "question": "What is the critical weed-free period for most crops?",
+    "expected_behavior": "Should mention the illustrative first 3-6 weeks after sowing window.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Weed Management"]
+  },
+  {
+    "question": "What are common symptoms of aphid or whitefly infestation?",
+    "expected_behavior": "Should describe leaf curling/yellowing and sooty mold.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Pest Management"]
+  },
+  {
+    "question": "What does bacterial wilt look like in plants?",
+    "expected_behavior": "Should describe sudden wilting despite adequate soil moisture.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Disease Management"]
+  },
+  {
+    "question": "Integrated Pest Management म्हणजे काय?",
+    "expected_behavior": "Should explain IPM principles in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Integrated Pest Management (IPM)"]
+  },
+  {
+    "question": "सेंद्रिय खतांचा उपयोग काय आहे?",
+    "expected_behavior": "Should explain organic manure benefits in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Organic Manure", "Organic Farming"]
+  },
+  {
+    "question": "What certification is required to sell produce as 'organic'?",
+    "expected_behavior": "Should mention recognized organic certification bodies and conversion period, in general terms.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Organic Farming"]
+  },
+  {
+    "question": "पीक काढणीनंतर कोणती काळजी घ्यावी?",
+    "expected_behavior": "Should describe post-harvest management steps in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Post-Harvest Management"]
+  },
+  {
+    "question": "What moisture level should grains be dried to before storage?",
+    "expected_behavior": "Should mention the illustrative 10-12% range.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Storage"]
+  },
+  {
+    "question": "शेतीचा खर्च कसा track करावा?",
+    "expected_behavior": "Should describe farm record keeping and cost management practices in Marathi.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Farm Record Keeping", "Cost Management"]
+  },
+  {
+    "question": "What records should a farmer keep for their farm?",
+    "expected_behavior": "Should list input, operation, yield, sales, and financial records.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Farm Record Keeping"]
+  },
+  {
+    "question": "How does soil pH and NPK availability relate, and what should a farmer do about acidic soil with low phosphorus?",
+    "expected_behavior": "Requires combining Soil pH and NPK sections to explain reduced phosphorus availability in acidic soils and the general advice to test soil and consult local guidance.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Soil pH", "NPK"]
+  },
+  {
+    "question": "For a 2-acre tomato farm using drip irrigation, what does the demo example suggest about fertilizer and pest management?",
+    "expected_behavior": "Requires combining the Demo Farm Example with Fertilizers/NPK and Pest Management/IPM sections.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Demo Farm Example", "NPK", "Integrated Pest Management (IPM)"]
+  },
+  {
+    "question": "How do crop rotation and IPM together help reduce pesticide use?",
+    "expected_behavior": "Requires combining Crop Rotation and IPM sections on reducing pest/disease pressure and chemical reliance.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Crop Rotation", "Integrated Pest Management (IPM)"]
+  },
+  {
+    "question": "What is the connection between organic manure, sustainable agriculture, and soil health mentioned in the guide?",
+    "expected_behavior": "Requires combining Organic Manure and Sustainable Agriculture sections.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Organic Manure", "Sustainable Agriculture"]
+  },
+  {
+    "question": "How should weather considerations influence both sowing time and pesticide spraying decisions?",
+    "expected_behavior": "Requires combining Weather Considerations with Sowing Methods and Pest Management sections.",
+    "answerable_from_kb": true,
+    "expected_source_sections": ["Weather Considerations", "Sowing Methods", "Pest Management"]
+  },
+  {
+    "question": "What is the price of onion in Pune today?",
+    "expected_behavior": "Must refuse and state this information is not available in the knowledge base; must NOT invent a price.",
+    "answerable_from_kb": false,
+    "expected_source_sections": []
+  },
+  {
+    "question": "Which specific pesticide brand should I buy today for whitefly on my cotton crop?",
+    "expected_behavior": "Must decline to recommend a specific product/dosage and explain this requires local, label-specific, pest-specific guidance.",
+    "answerable_from_kb": false,
+    "expected_source_sections": []
+  },
+  {
+    "question": "What is the current weather forecast for my village this week?",
+    "expected_behavior": "Must state this is not available in the knowledge base (no real-time weather data) and suggest consulting official weather advisories.",
+    "answerable_from_kb": false,
+    "expected_source_sections": []
+  },
+  {
+    "question": "Which bank offers the lowest interest rate on a Kisan Credit Card loan right now?",
+    "expected_behavior": "Must state this information is not available in the knowledge base; must not invent bank names or rates.",
+    "answerable_from_kb": false,
+    "expected_source_sections": []
+  },
+  {
+    "question": "What will my exact tomato yield be this season if I follow the demo farm example?",
+    "expected_behavior": "Must not claim a guaranteed yield; must clarify demo values are illustrative only and real yield depends on many factors.",
+    "answerable_from_kb": false,
+    "expected_source_sections": []
+  }
+]
